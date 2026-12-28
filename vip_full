@@ -224,51 +224,51 @@ https://vietanhtv.id.vn/sctv/sctv-4k/index.m3u8
 
 
 #-----------------------Kênh VTVCab-------------------------------#
-# EXTINF:-1 tvg-id="viegiairi" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON Vie Giải Trí
+# EXTINF:-1 tvg-id="viegiairi" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_vie_giai_tri.png", ON Vie Giải Trí
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=180
 
-# EXTINF:-1 tvg-id="onmovies" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", On Movies - You TV
+# EXTINF:-1 tvg-id="onmovies" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_movies.png", On Movies - You TV
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=181
 
-# EXTINF:-1 tvg-id="onechannel" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON E Channel
+# EXTINF:-1 tvg-id="onechannel" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_e_channel.png", ON E Channel
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=182
 
-# EXTINF:-1 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", On O2TV
+# EXTINF:-1 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_o2tv.png", On O2TV
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=136
 
-# EXTINF:-1 tvg-id="onbibi" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", On BiBi
+# EXTINF:-1 tvg-id="onbibi" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_bibi.png", On BiBi
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=178
 
-# EXTINF:-1 tvg-id="oncine" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON Cine
+# EXTINF:-1 tvg-id="oncine" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_cine.png", ON Cine
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=176
 
-# EXTINF:-1 tvg-id="onstyle" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON Style TV
+# EXTINF:-1 tvg-id="onstyle" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_style_tv.png", ON Style TV
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=184
 
-# EXTINF:-1 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", On Music
+# EXTINF:-1 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_music.png", On Music
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=185
 
-# EXTINF:-1 tvg-id="viedramas" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON Vie Dramas
+# EXTINF:-1 tvg-id="viedramas" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_vie_dramas.png", ON Vie Dramas
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=177
 
-# EXTINF:-1 tvg-id="onvfamily" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON V Family
+# EXTINF:-1 tvg-id="onvfamily" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_v_family.png", ON V Family
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=187
 
-# EXTINF:-1 tvg-id="onkids" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", On Kids
+# EXTINF:-1 tvg-id="onkids" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_kids.png", On Kids
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=179
 
-# EXTINF:-1 tvg-id="onlife" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", On Life
+# EXTINF:-1 tvg-id="onlife" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_life.png", On Life
 # EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=188
 
@@ -285,7 +285,7 @@ http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGZ3jVwbodnd-XsYnXY4nccw/ts
 http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGfjELkpuULaoe1h2pAp4xpE/ts
 
 # KODIPROP:inputstream.adaptive.license_key=c410ddc6a75244639fd0561fba5ef19b:30d13ea42031b9ff8271e5dc37d90e10
-# EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://i.imgur.com/zrSJXtH.png", ON Golf
+# EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://dvtshophcm.com/iptv/logo/on_golf.png", ON Golf
 https://cdnet-cdn-01.onsports.vn/onplus/THETHAO_GOLF_HD/manifest.mpd
 
 
